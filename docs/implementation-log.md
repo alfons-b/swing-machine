@@ -338,3 +338,18 @@ Owner: (1) honest client identity for BCA, yes; (2) supplied ANTAM H1-2025 state
   - The refresh planner now moves a ticker with a 404 in the last 7 days to the back of the
     queue (`plan_refresh(not_found_backoff_days=7)`).
   - A test covers this.
+
+## 2026-11-29 — Daily run 8 (last), evaluation and data package
+
+- **Daily run:** healthy. 534 stocks with about a year of history; 129,617 bars; latest session
+  2026-11-27. Vendor reconciliation: 56 pass, 1 acknowledged.
+- **Backup:** `20261129T104832Z-71197a`, fully restore-tested (row counts match). The raw
+  archive copy verified 1,254 files.
+- **Data package** `idx-data-20261129T104832Z-71197a.tar.gz` (43 MB) was sent to the owner:
+  - the dump, its manifest and the verify result;
+  - the raw archive;
+  - model artifacts and reports;
+  - backtest reports;
+  - a README.
+- `docs/evaluation-2026-11-30.md` lists eight decisions for the owner.
+- The daily scheduled task was disabled as planned.
